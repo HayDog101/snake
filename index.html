@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+
+    <style>
+        #display {
+            width: 240px;
+            padding: 0.75rem;
+            margin-bottom: 0.5rem;
+            border: 1px solid #888;
+            border-radius: 6px;
+            background: #f7f7f7;
+        }
+
+        #display input {
+            display: block;
+            width: 100%;
+            box-sizing: border-box;
+            padding: 0.5rem;
+            margin-bottom: 0.5rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font: 1.1rem monospace;
+        }
+
+        #display input:last-child {
+            margin-bottom: 0;
+        }
+
+        #display input::placeholder {
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <div id="loginPannel">
+
+        <div id="display">
+            <input type="text" id="usernameDisplay" placeholder="Username">
+            <input type="password" id="passwordDisplay" placeholder="Password">
+        </div>
+
+        <button data-action="login">Login</button>
+        <button data-action="createAccount">Create Account</button>
+    </div>
+
+    <script type="module" src="dist/index.js"></script>
+</body>
+</html>
